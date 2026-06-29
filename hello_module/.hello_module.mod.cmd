@@ -1,0 +1,1 @@
+cmd_/home/xuyi5/t113_work/kernel_modules/hello_module/hello_module.mod := { echo  /home/xuyi5/t113_work/kernel_modules/hello_module/hello_module.o; echo; } > /home/xuyi5/t113_work/kernel_modules/hello_module/hello_module.mod

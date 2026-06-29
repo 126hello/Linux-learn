@@ -1,0 +1,1 @@
+cmd_/home/xuyi5/t113_work/kernel_modules/mychar_driver/mychar_driver2.ko := arm-none-linux-gnueabihf-ld -r -EL --build-id  -T ./scripts/module-common.lds -o /home/xuyi5/t113_work/kernel_modules/mychar_driver/mychar_driver2.ko /home/xuyi5/t113_work/kernel_modules/mychar_driver/mychar_driver2.o /home/xuyi5/t113_work/kernel_modules/mychar_driver/mychar_driver2.mod.o;  true

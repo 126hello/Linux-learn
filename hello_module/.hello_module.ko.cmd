@@ -1,0 +1,1 @@
+cmd_/home/xuyi5/t113_work/kernel_modules/hello_module/hello_module.ko := arm-none-linux-gnueabihf-ld -r -EL --build-id  -T ./scripts/module-common.lds -o /home/xuyi5/t113_work/kernel_modules/hello_module/hello_module.ko /home/xuyi5/t113_work/kernel_modules/hello_module/hello_module.o /home/xuyi5/t113_work/kernel_modules/hello_module/hello_module.mod.o;  true
